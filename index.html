@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock API</title>
+    <link rel="shortcut icon" href="src/logo.png" type="image/x-icon">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background: #f4f4f7;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .stock-container{
+            display: flex;
+            flex-direction: column;
+            width: 90%;
+            max-width: 300px;
+            text-align: justify;
+            background: white;
+            box-shadow: 
+            5px 5px rgba(255, 178, 122, 0.4),
+            10px 10px rgba(255, 178, 122, 0.3),
+            15px 15px rgba(255, 178, 122, 0.2),
+            20px 20px rgba(255, 178, 122, 0.1),
+            25px 25px rgba(255, 178, 122, 0.05)
+            ;
+            padding: 24px;
+            border-radius: 12px;
+            letter-spacing: 1.2px;
+            font-size: 15px;
+        }
+        .flex-card{
+            display: flex;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="stock-container">
+        <h2 id="name">Name:</h2>
+        <h2 id="symbol">Symbol:</h2>
+        <div class="flex-card">
+            <h2 id="price">Price:</h2>
+            <span id="pricesym"></span>
+        </div>
+        <h2 id="time">Time:</h2>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
